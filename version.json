@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.27.2",
-  "notas": "Falta justificada e injustificada en la planilla de obra (las dos descuentan). Los finiquitados del mes salen en la planilla de su obra.",
+  "version": "2026.11.27.3",
+  "notas": "Revisión: «Ignorar esta fila» para filas que no son de ningún trabajador (no van a TALANA). Archivos «…-Nov.2026» ahora reconocen su obra.",
   "archivo": "sei_app.zip",
-  "sha256": "4db05fa62f0b0caab9d1bf553cfebd28727fb099ccc2a2f0c4e269d87487834d"
+  "sha256": "278feb4a2edad3b111eba9972f8464d7e71086141b1438674a37af851cc3fe3a"
 }
