@@ -1,6 +1,6 @@
 {
-  "version": "2026.10.30.4",
-  "notas": "Opción Vacaciones en la planilla de obra (no descuenta días). Trabajadores no informados por su obra en Revisión. Configuración más simple.",
+  "version": "2026.11.27",
+  "notas": "La planilla de obra sale aunque falte Pillow (arregla «Failed to fetch» en Mac). Avisos claros cuando la app no responde o falla.",
   "archivo": "sei_app.zip",
-  "sha256": "bae35d9b07db945d5b5ed4908e2c264064663649d945abb54a121a28c75eb0bc"
+  "sha256": "e1fc4b66a04ec412058319835c80a2ac64b9cd992c74f834d4a01e3f99d7f831"
 }
